@@ -1,6 +1,6 @@
 { lib, buildGo126Module, fetchFromGitHub }:
 let
-  version = "0.2.59";
+  version = "0.7.0";
 in
 buildGo126Module {
   pname = "langsmith-cli";
@@ -10,10 +10,10 @@ buildGo126Module {
     owner = "langchain-ai";
     repo = "langsmith-cli";
     tag = "v${version}";
-    hash = "sha256-6iqqOSU0D93/6RsvUuEPqGj2+xIwFrpaIoipPaNhPvY=";
+    hash = "sha256-K4bM78nkuuxpOwPy6vXQ5aW1mrGLI1BV73p8yzbyKFY=";
   };
 
-  vendorHash = "sha256-t3gr1YMJ4N7KfJlFALuFf2eeZ87XvlOv8kKiu2RTqyg=";
+  vendorHash = "sha256-SnvdyBYqBybRkO/nWjpbT1XCZdtFIJ4952WjJXglQWU=";
 
   subPackages = [ "cmd/langsmith" ];
 
