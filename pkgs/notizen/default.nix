@@ -1,8 +1,8 @@
-{ lib, buildGo126Module, fetchFromGitHub }:
+{ lib, buildGo127Module, fetchFromGitHub }:
 let
   version = "0.4.0";
 in
-buildGo126Module {
+buildGo127Module {
   pname = "notizen";
   inherit version;
 
