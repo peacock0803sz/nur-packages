@@ -18,7 +18,7 @@ buildGo127Module {
   ldflags = [
     "-s"
     "-w"
-    "-X=github.com/peacock0803sz/notizen/cmd/notizen/main.version=v${version}"
+    "-X=main.version=v${version}"
   ];
   doCheck = false;
 
