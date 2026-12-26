@@ -1,6 +1,6 @@
 { lib, buildGo127Module, fetchFromGitHub }:
 let
-  version = "2.62.3";
+  version = "2.66.7";
 in
 buildGo127Module {
   pname = "aqua";
@@ -10,10 +10,10 @@ buildGo127Module {
     owner = "aquaproj";
     repo = "aqua";
     tag = "v${version}";
-    hash = "sha256-SrkSel+hiUIRAip/U3ODFkLBkqFjVKjar6TbkQab+lE=";
+    hash = "sha256-Hxta9IbbJM23fcelMJjfZZEVUE1vrNkJHO/97W2A3O8=";
   };
 
-  vendorHash = "sha256-PLtYXYpbZKHDzvK589wZtpVcv2YIBxLruHLHKbRjM30=";
+  vendorHash = "sha256-vfcn159sLGj8AqcR29sk9fMuDftw0Tubfu1FsaXcS1Y=";
   subPackages = [ "cmd/aqua" ];
   ldflags = [ "-s" "-w" "-X=main.version=${version}" ];
 
