@@ -1,6 +1,6 @@
 { lib, buildGo127Module, fetchFromGitHub }:
 let
-  version = "4.14.12";
+  version = "4.14.21";
 in
 buildGo127Module {
   pname = "tfcmt";
@@ -10,10 +10,10 @@ buildGo127Module {
     owner = "suzuki-shunsuke";
     repo = "tfcmt";
     tag = "v${version}";
-    hash = "sha256-S7zH8TxRRzRjLG9b3ixeCsOdMwNU10W6jFoqILPuGPs=";
+    hash = "sha256-EaF8ZNw7ZxKXyM9X0pC7CT9KLIYFYsvVlodoTtAqCec=";
   };
 
-  vendorHash = "sha256-f/dKs9MkhSrWrmbmJLDMUDDwgrwWMs1q0WKnfHVioyU=";
+  vendorHash = "sha256-qxJdlqKzqAgGpID7bAeM0vl1IY/735/Rx/ri/rP/XFA=";
   ldflags = [ "-s" "-w" "-X=main.version=v${version}" ];
 
   meta = {
